@@ -1,0 +1,1 @@
+Pipe COMMAND1 to COMMAND2, when one closes the other one is killed.
